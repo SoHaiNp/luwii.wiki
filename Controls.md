@@ -10,6 +10,10 @@
 
 In Game Boy games, the Classic's **x / y** and the GameCube's **X / Y** are turbo A and turbo B: held, they press the button over and over. The sideways Wii Remote has no turbo buttons. In NES games they do nothing.
 
+Every controller plays as player 1: a game's player 2 cannot be played yet.
+
+In Famicom Disk System games (not tried yet), **L** turns the disk over and **R** ejects or inserts it, on the Classic or the GameCube controller: the sideways Wii Remote has no L or R.
+
 The GameCube controller has only been tried in Dolphin so far, not on a real Wii.
 
 ## The consoles
@@ -55,4 +59,4 @@ Games save as on the real cartridge (if the cartridge had a battery): save in th
 
 ## Save states
 
-A save state keeps the whole game at one moment, from the HOME menu, even in games that cannot save. The achievements' progress is kept with it. They are RetroArch's files, so a state moves between LuWii and RetroArch with the same core (Gambatte, FCEUmm). See [Files on the card](Files-on-the-card).
+A save state keeps the whole game at one moment, from the HOME menu, even in games that cannot save. The achievements' progress is kept with it. They are RetroArch's files: LuWii's states load in RetroArch with the same core (Gambatte, FCEUmm), and RetroArch's load in LuWii if RetroArch saved them uncompressed (Savestate Compression off) with a version of the core that accepts them. See [Files on the card](Files-on-the-card).

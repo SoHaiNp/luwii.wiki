@@ -8,7 +8,7 @@ The log never contains your password or token. It does contain your RetroAchieve
 
 ## When LuWii stops working
 
-If LuWii hits a fault it cannot go on from, it shows its own screen, instead of a red screen of numbers: LuWii had to stop, and a report was saved on the card, `luwii/crash/1.txt` (then `2.txt`, and so on). Attach that file to an [issue](https://github.com/SoHaiNp/luwii/issues), with what you were doing. **RESET** on the Wii, or **HOME**, goes back to the Homebrew Channel; the Power button turns the Wii off.
+If LuWii hits a fault it cannot go on from, it shows its own screen, instead of a red screen of numbers: LuWii had to stop, and a report was saved on the card (or the USB drive LuWii runs from), `luwii/crash/1.txt` (then `2.txt`, and so on). Attach that file to an [issue](https://github.com/SoHaiNp/luwii/issues), with what you were doing. **RESET** on the Wii, **HOME**, or Start + Z on a GameCube controller goes back to the Homebrew Channel, as the screen's bottom line says (after some faults, only RESET works, and the line says so); the Power button turns the Wii off.
 
 The report holds what happened and where, LuWii's version, and the log's last lines: never your password or your login token, but those lines name your RetroAchievements user and the games you played, so look at it before you post it. If the report could not be saved, the screen says so: take a picture of the screen instead. The next time LuWii starts, its log names a new report once.
 
@@ -38,7 +38,9 @@ Hold **A + B** (Wii Remote) or **L + R** (Classic or GameCube controller) for a 
 - **Sound:** after a slow moment, the sound pauses for a fraction of a second to refill rather than crackle.
 - **GameCube controller:** tried only in Dolphin so far.
 - **NES speed:** a NES game runs 0.27% slow on a 60 Hz TV (the NES makes 60.10 frames a second, the TV shows 59.94), with no frame skipped.
-- **Famicom Disk System:** not tried on a real Wii yet.
+- **Famicom Disk System:** not tried yet.
+- **One player only:** every controller plays as player 1.
+- **No Zapper:** light gun games (Duck Hunt) cannot be played.
 - **Leaving with the network stuck** (a server name that never resolves) may freeze the Wii on the way back to the Homebrew Channel: hold the Power button ([#125](https://github.com/SoHaiNp/luwii/issues/125), not seen so far).
 
 The picture limits are tracked in [#51](https://github.com/SoHaiNp/luwii/issues/51).

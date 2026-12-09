@@ -30,7 +30,7 @@ To back up your progress, copy `saves/` (and `states/`, for your save states) to
 
 ## Save states
 
-`states/<console>/<core>/<game>.state1` to `.state10`, one per slot, each with a `.png` of its moment. They are RetroArch's files: a state moves between LuWii and RetroArch with the same core. A state also holds the game's battery save of that moment and the achievements' progress.
+`states/<console>/<core>/<game>.state1` to `.state10`, one per slot, each with a `.png` of its moment. They are RetroArch's files: LuWii's states load in RetroArch with the same core, and RetroArch's load in LuWii if saved uncompressed (RetroArch's Savestate Compression off); otherwise the menu says why it cannot load one. A state also holds the game's battery save of that moment and the achievements' progress.
 
 ## Updating LuWii
 

@@ -11,7 +11,7 @@ You need a Wii with the [Homebrew Channel](https://wiibrew.org/wiki/Homebrew_Cha
 3. Copy both folders to the **root** of the SD card, next to the card's own `apps/` if it has one.
    - **Merge, never replace.** If the card already has `apps/`, the copy must add `luwii/` to it. Windows merges folders by itself. On a Mac, Finder's **Replace** deletes the card's `apps/` with every other app in it: hold **Option** while dragging and choose **Merge**.
    - **The folders must be at the root.** Windows' "Extract All" puts them in a `luwii-<version>-wii` folder: copy what is inside it, not the folder. The Homebrew Channel only looks in `apps/` at the root.
-4. Put your games in `luwii/roms/`, all in the same folder: `.gb`, `.gbc` or `.dmg` (Game Boy), `.nes`, `.unf` or `.unif` (NES), or a `.zip` with one inside (`.7z` is not read). LuWii sorts them by console. Famicom Disk System games (`.fds`) also need the BIOS, `disksys.rom`, in a `luwii/system/` folder (not tried on a real Wii yet).
+4. Put your games in `luwii/roms/`, all in the same folder: `.gb`, `.gbc` or `.dmg` (Game Boy), `.nes`, `.unf` or `.unif` (NES), or a `.zip` with one inside (`.7z` is not read). LuWii sorts them by console. Famicom Disk System games (`.fds`) also need the BIOS, `disksys.rom`, in `luwii/system/` (LuWii makes that folder), and a Classic or GameCube controller to turn the disk over (not tried yet).
 5. Put the card in the Wii, open the Homebrew Channel and start **LuWii**.
 
 LuWii looks for `luwii/` on the SD card first; if the card has no `luwii/` folder, it uses a USB drive.
